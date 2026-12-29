@@ -1,0 +1,7 @@
+*.class
+build/
+out/
+passwords.txt
+users.txt
+config.properties
+.env
